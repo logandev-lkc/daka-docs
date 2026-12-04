@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "updated": "2026-12-04",
+  "_howto": "改這個檔案 → git push → 全用戶 app 啟動時自動更新(6 小時節流)。color 可用 '#RRGGBB' 或整數;欄位:name/emoji/color/appUrl/webUrl/androidPackage/iconUrl。presets=範本清單(打卡任務),catalog=選 App 目錄。",
+  "presets": [
+    {"name": "momo購物 簽到", "emoji": "🛍️", "color": "#EC407A", "appUrl": "momoshop://", "webUrl": "https://www.momoshop.com.tw", "androidPackage": "com.momo.mobile.shoppingv2.android"},
+    {"name": "蝦皮 蝦幣簽到", "emoji": "🦐", "color": "#FF7043", "appUrl": "shopeetw://", "webUrl": "https://shopee.tw/shopee-coins", "androidPackage": "com.shopee.tw"},
+    {"name": "LINE POINTS 任務", "emoji": "🟢", "color": "#66BB6A", "appUrl": "line://", "webUrl": "https://points.line.me", "androidPackage": "jp.naver.line.android"},
+    {"name": "國泰 CUBE 簽到", "emoji": "💳", "color": "#26A69A", "webUrl": "https://www.cathaybk.com.tw"},
+    {"name": "全家 FamiPoint", "emoji": "🏪", "color": "#42A5F5", "webUrl": "https://www.family.com.tw"},
+    {"name": "7-ELEVEN OPENPOINT", "emoji": "7️⃣", "color": "#EF5350", "webUrl": "https://www.openpoint.com.tw"},
+    {"name": "街口支付 簽到", "emoji": "🧧", "color": "#FFA726", "appUrl": "jkopay://", "webUrl": "https://www.jkopay.com"},
+    {"name": "台新 Richart", "emoji": "🐶", "color": "#7E57C2", "webUrl": "https://richart.tw"},
+    {"name": "全聯 PX Pay", "emoji": "🛒", "color": "#66BB6A", "webUrl": "https://www.pxmart.com.tw"},
+    {"name": "PChome 簽到", "emoji": "🏠", "color": "#42A5F5", "webUrl": "https://24h.pchome.com.tw"},
+    {"name": "樂天市場 簽到", "emoji": "🎁", "color": "#EF5350", "webUrl": "https://www.rakuten.com.tw"}
+  ],
+  "catalog": [
+    {"name": "momo購物", "emoji": "🛍️", "color": "#EC407A", "appUrl": "momoshop://", "webUrl": "https://www.momoshop.com.tw", "androidPackage": "com.momo.mobile.shoppingv2.android"},
+    {"name": "蝦皮購物", "emoji": "🦐", "color": "#FF7043", "appUrl": "shopeetw://", "webUrl": "https://shopee.tw", "androidPackage": "com.shopee.tw"},
+    {"name": "LINE", "emoji": "🟢", "color": "#66BB6A", "appUrl": "line://", "webUrl": "https://line.me", "androidPackage": "jp.naver.line.android"},
+    {"name": "國泰 CUBE", "emoji": "💳", "color": "#26A69A", "webUrl": "https://www.cathaybk.com.tw"},
+    {"name": "台新 Richart", "emoji": "🐶", "color": "#7E57C2", "webUrl": "https://richart.tw"},
+    {"name": "街口支付", "emoji": "🧧", "color": "#FFA726", "appUrl": "jkopay://", "webUrl": "https://www.jkopay.com"},
+    {"name": "全聯 PX Pay", "emoji": "🛒", "color": "#66BB6A", "webUrl": "https://www.pxmart.com.tw"},
+    {"name": "全家", "emoji": "🏪", "color": "#42A5F5", "webUrl": "https://www.family.com.tw"},
+    {"name": "7-ELEVEN OPENPOINT", "emoji": "7️⃣", "color": "#EF5350", "webUrl": "https://www.openpoint.com.tw"},
+    {"name": "PChome 24h", "emoji": "🏠", "color": "#42A5F5", "webUrl": "https://24h.pchome.com.tw"},
+    {"name": "樂天市場", "emoji": "🎁", "color": "#EF5350", "webUrl": "https://www.rakuten.com.tw"}
+  ]
+}
